@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pergament – Datenschutzerklärung</title>
+<style>
+body{max-width:42rem;margin:3rem auto;padding:0 1.2rem;font:17px/1.6 Georgia,serif;color:#2b2118;background:#f4ead5}
+h1,h2{font-weight:normal}a{color:#8a2b0e}
+</style>
+</head>
+<body>
+<h1>Datenschutzerklärung für Pergament</h1>
+<p>Stand: 28. November 2026. Verantwortlich: Marc Trömel, marc.troe@googlemail.com</p>
+
+<h2>1. Speicherung auf dem Gerät</h2>
+<p>Alles, was Sie in Pergament schreiben oder diktieren, wird zunächst nur auf Ihrem Gerät gespeichert. Der Entwickler betreibt keinen eigenen Server und erhält keine Ihrer Inhalte. Die App enthält keine Werbung, kein Tracking und keine Analysedienste.</p>
+
+<h2>2. Google Drive (optional)</h2>
+<p>Wenn Sie den Abgleich mit Google Drive einschalten, meldet sich die App über Google mit Ihrem Konto an und erhält nur die Berechtigung <code>drive.file</code>. Damit kann sie ausschließlich Dateien sehen und ändern, die sie selbst angelegt hat (den Ordner „Pergament“ und dessen Inhalt). Auf Ihre übrigen Drive-Dateien hat die App keinen Zugriff.</p>
+<p>Die Notizbuch-Dateien werden direkt zwischen Ihrem Gerät und Ihrem Google-Drive-Konto übertragen. Für diese Speicherung gelten die Datenschutzbestimmungen von Google. Gelöschte Blätter verschiebt die App in einen Unterordner „Papierkorb“ in Ihrem Drive; sie löscht dort nichts endgültig.</p>
+<p>Die über Google-APIs erhaltenen Daten werden nur genutzt, um Ihr Notizbuch zwischen Ihren Geräten abzugleichen und in der App anzuzeigen. Sie werden nicht an Dritte weitergegeben – mit der einzigen Ausnahme des KI-Diktats, wenn Sie es selbst auslösen (siehe Abschnitt 3) –, nicht für Werbung genutzt und nicht zum Training von KI-Modellen verwendet. Die Nutzung entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+
+<h2>3. KI-Diktat (optional)</h2>
+<p>Wenn Sie das KI-Diktat nutzen, sendet die App den Inhalt des aktuellen Blatts (Text und Bilder des Blatts) zusammen mit Ihrer Anweisung an die Schnittstelle von Anthropic (Claude API). Dafür wird ein API-Schlüssel verwendet, den Sie selbst in der App hinterlegen. Inhalte aus Google Drive werden dabei nur insoweit übermittelt, als sie Teil des Blatts sind, das Sie gerade bearbeiten und für das Sie das KI-Diktat ausdrücklich auslösen. Für die Verarbeitung bei Anthropic gelten deren Bedingungen und Datenschutzbestimmungen.</p>
+
+<h2>4. Spracherkennung</h2>
+<p>Für das normale Diktat nutzt die App die Spracherkennung des Geräts, nach Möglichkeit die Offline-Erkennung. Ist keine Offline-Erkennung verfügbar, verwendet Android den eingestellten Spracherkennungsdienst; dieser kann Audiodaten an seinen Anbieter übertragen.</p>
+
+<h2>5. Ihre Rechte</h2>
+<p>Sie können den Drive-Abgleich jederzeit beenden und den Zugriff der App in den Einstellungen Ihres Google-Kontos (myaccount.google.com, Bereich „Sicherheit“) widerrufen. Die Daten auf Ihrem Gerät und in Ihrem Drive verwalten Sie selbst. Fragen richten Sie bitte an die oben genannte Adresse.</p>
+
+<h2 lang="en">Summary in English</h2>
+<p lang="en">Pergament stores your notes on your device. If you enable Google Drive sync, the app uses only the <code>drive.file</code> scope and can access only files it created itself. Data received from Google APIs is used solely to sync and display your notebook; it is not shared with third parties (the only exception being the AI dictation described below, when you trigger it yourself), not used for advertising and not used to train AI models, in accordance with the Google API Services User Data Policy, including the Limited Use requirements. If you use the optional AI dictation, the page you are editing is sent to the Anthropic API using your own API key, only when you trigger it. There is no developer server, no advertising and no analytics.</p>
+</body>
+</html>
